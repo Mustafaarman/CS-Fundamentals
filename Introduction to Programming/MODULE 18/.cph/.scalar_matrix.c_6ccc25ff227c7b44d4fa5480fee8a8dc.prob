@@ -1,0 +1,1 @@
+{"name":"Local: scalar_matrix","url":"f:\\Phitron\\Introduction to Programming\\MODULE 18\\scalar_matrix.c","tests":[{"id":1778478101558,"input":"4\n0 0 0 2\n0 0 2 0\n0 2 0 0\n2 0 0 0\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Phitron\\Introduction to Programming\\MODULE 18\\scalar_matrix.c","group":"local","local":true}

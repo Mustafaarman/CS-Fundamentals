@@ -1,0 +1,1 @@
+{"name":"Local: three","url":"f:\\Phitron\\Introduction to Programming\\Final Assignment\\three.c","tests":[{"id":1778822964276,"input":"5 3\n1 2 3 \n5 6 7 \n6 5 4\n3 5 4\n1 2 3","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Phitron\\Introduction to Programming\\Final Assignment\\three.c","group":"local","local":true}

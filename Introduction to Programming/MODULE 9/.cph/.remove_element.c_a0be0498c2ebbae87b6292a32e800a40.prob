@@ -1,0 +1,1 @@
+{"name":"Local: remove_element","url":"f:\\Phitron\\Introduction to Programming\\MODULE 9\\remove_element.c","tests":[{"id":1776529502315,"input":"5\n1 4 5 3 9\n3","output":"1 4 5 9"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Phitron\\Introduction to Programming\\MODULE 9\\remove_element.c","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: insert_element","url":"f:\\Phitron\\Introduction to Programming\\MODULE 9\\insert_element.c","tests":[{"id":1776527184746,"input":"5\n1 2 4 5 6\n2 40","output":"1 2 40 4 5 6"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Phitron\\Introduction to Programming\\MODULE 9\\insert_element.c","group":"local","local":true}

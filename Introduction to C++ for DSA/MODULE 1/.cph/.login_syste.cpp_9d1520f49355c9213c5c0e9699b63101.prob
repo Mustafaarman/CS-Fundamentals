@@ -1,0 +1,1 @@
+{"name":"Local: login_syste","url":"f:\\Phitron\\Introduction to C++ for DSA\\MODULE 1\\login_syste.cpp","tests":[{"id":1779270049442,"input":"admin\n65485\nadmin\n4567\nadmin\n6546\nadmin\n6548","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Phitron\\Introduction to C++ for DSA\\MODULE 1\\login_syste.cpp","group":"local","local":true}

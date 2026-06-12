@@ -1,0 +1,1 @@
+{"name":"Local: compare_string","url":"f:\\Phitron\\Introduction to Programming\\MODULE 15.5\\compare_string.c","tests":[{"id":1778156036859,"input":"0123456789","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Phitron\\Introduction to Programming\\MODULE 15.5\\compare_string.c","group":"local","local":true}
